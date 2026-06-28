@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Living Eco — Skincare for Your Fabrics</title>
+  <meta name="description" content="Laundry sheets, fabric care and air freshener sheets infused with the raw power of nature. Simple Living Eco — skincare for your fabrics." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <style>
+    /* Scroll-reveal animation */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .reveal.revealed { opacity: 1; transform: translateY(0); }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideInToast {
+      from { opacity: 0; transform: translateY(12px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo">
+      <div class="nav__logo-icon">🌿</div>
+      <div class="nav__logo-text">
+        <span class="nav__logo-name">Simple Living Eco</span>
+        <span class="nav__logo-sub">Pure · Natural · Conscious</span>
+      </div>
+    </a>
+
+    <ul class="nav__links">
+      <li><a href="#catalogue">Catalogue</a></li>
+      <li><a href="#ingredients">Ingredients</a></li>
+      <li><a href="#sustainability">Sustainability</a></li>
+      <li><a href="#catalogue" class="nav__cta">Shop Now</a></li>
+    </ul>
+
+    <button class="nav__menu-btn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Cart indicator -->
+    <div style="position:relative; margin-left:12px; display:flex; align-items:center;">
+      <span style="font-size:22px; cursor:pointer;">🛍</span>
+      <span id="cart-count" style="display:none; position:absolute; top:-6px; right:-8px; background:var(--sage); color:#fff; border-radius:50%; width:18px; height:18px; font-size:10px; font-weight:700; align-items:center; justify-content:center;">0</span>
+    </div>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero container">
+    <div class="hero__content">
+      <div class="hero__badge">100% Plant-Powered Sheets</div>
+
+      <h1 class="hero__title">
+        Skincare for
+        <em>Your Fabrics</em>
+      </h1>
+
+      <p class="hero__tagline">Infused with the raw power of nature.</p>
+
+      <p class="hero__desc">
+        From the wash cycle to the wardrobe, Simple Living Eco wraps every fibre
+        in botanical goodness — ultra-concentrated, zero-waste sheets that clean,
+        soften, refresh and protect, naturally.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#catalogue" class="btn btn--primary">Explore the Range ↓</a>
+        <a href="#ingredients" class="btn btn--outline">Our Ingredients</a>
+      </div>
+
+      <div class="hero__stats">
+        <div>
+          <div class="hero__stat-num">7</div>
+          <div class="hero__stat-label">Product lines</div>
+        </div>
+        <div>
+          <div class="hero__stat-num">100%</div>
+          <div class="hero__stat-label">Plant-based actives</div>
+        </div>
+        <div>
+          <div class="hero__stat-num">0</div>
+          <div class="hero__stat-label">Plastic packaging</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="hero__blob">
+        <div class="hero__product-stack">
+          <div class="hero__product-card">
+            <span class="hero__product-emoji">🌊</span>
+            <span class="hero__product-name">Laundry Detergent Sheets</span>
+          </div>
+          <div class="hero__product-card">
+            <span class="hero__product-emoji">🌸</span>
+            <span class="hero__product-name">Fabric Care</span>
+          </div>
+          <div class="hero__product-card">
+            <span class="hero__product-emoji">✨</span>
+            <span class="hero__product-name">Scent Boosters</span>
+          </div>
+          <div class="hero__product-card">
+            <span class="hero__product-emoji">🐾</span>
+            <span class="hero__product-name">Pet Range</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     PHILOSOPHY STRIP
+══════════════════════════════════════ -->
+<section class="philosophy">
+  <div class="philosophy__inner">
+    <div class="philosophy__pillar">
+      <div class="philosophy__icon">🌱</div>
+      <h3 class="philosophy__title">Pure Botanicals</h3>
+      <p class="philosophy__desc">Every active ingredient is derived from plants, minerals, and nature's own chemistry — never synthetic fillers or petrochemicals.</p>
+    </div>
+    <div class="philosophy__pillar">
+      <div class="philosophy__icon">🫧</div>
+      <h3 class="philosophy__title">Ultra-Concentrated</h3>
+      <p class="philosophy__desc">One small sheet holds the cleaning and conditioning power of a full bottle of liquid, dissolving completely with zero residue.</p>
+    </div>
+    <div class="philosophy__pillar">
+      <div class="philosophy__icon">♻️</div>
+      <h3 class="philosophy__title">Zero Plastic</h3>
+      <p class="philosophy__desc">Packaged in 100% recycled and compostable card. No plastic bottles, no caps, no waste — just cardboard and conscience.</p>
+    </div>
+    <div class="philosophy__pillar">
+      <div class="philosophy__icon">🐰</div>
+      <h3 class="philosophy__title">Kind to All</h3>
+      <p class="philosophy__desc">Cruelty-free, dermatologically tested for sensitive skin, and pH-balanced to keep your fabrics — and your family — safe.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     CATALOGUE
+══════════════════════════════════════ -->
+<section class="catalogue" id="catalogue">
+  <div class="container">
+
+    <div class="section-header">
+      <div class="section-label">The Full Range</div>
+      <h2 class="section-title">Nature's Laundry Lab</h2>
+      <p class="section-desc">Seven product lines, one philosophy — botanical skincare science, applied to everything you wear, sleep in, and breathe.</p>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Products</button>
+      <button class="filter-btn" data-filter="laundry">Laundry Detergent</button>
+      <button class="filter-btn" data-filter="fabric-care">Fabric Care</button>
+      <button class="filter-btn" data-filter="scent">Scent Boosters</button>
+      <button class="filter-btn" data-filter="refresher">Fabric Refresher</button>
+      <button class="filter-btn" data-filter="pet">Pet Range</button>
+      <button class="filter-btn" data-filter="air">Air Freshener</button>
+    </div>
+
+
+    <!-- ─────────────────────────────────────
+         1. LAUNDRY DETERGENT SHEETS
+    ───────────────────────────────────── -->
+    <div class="category-section" data-category="laundry">
+      <div class="category-header">
+        <div class="category-icon-wrap">
+          <div class="category-icon" style="background:rgba(42,92,63,0.12);">🌊</div>
+          <div>
+            <div class="category-title">Laundry Detergent Sheets</div>
+            <div class="category-subtitle">The clean power of nature, one sheet at a time</div>
+          </div>
+        </div>
+        <span class="category-count">4 products</span>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Featured: Pure Botanical -->
+        <div class="product-card product-card--featured">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #E8F5E0 0%, #C8E6B8 100%);">
+            <span class="product-card__badge badge--best">Best Seller</span>
+            <span class="product-card__emoji">🌿</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#7BA05B;"></span>
+              <span class="scent-dot" style="background:#A8C48A;"></span>
+              <span class="scent-dot" style="background:#D4E8C2;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Laundry Detergent</div>
+            <h3 class="product-card__name">Pure Botanical Laundry Sheets</h3>
+            <p class="product-card__desc">
+              Our hero product. Fragrance-free and formulated for sensitive skin, these ultra-concentrated sheets dissolve in hot or cold water, lifting stains and odours with the power of plant-based surfactants and aloe vera extract. Safe for babies, allergy sufferers, and those with eczema-prone skin.
+            </p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌱 Aloe Vera</span>
+              <span class="ingredient-tag">🌾 Oat Extract</span>
+              <span class="ingredient-tag">🍋 Citric Acid</span>
+              <span class="ingredient-tag">🌿 Plant Surfactants</span>
+              <span class="ingredient-tag">Fragrance-Free</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£9.99</span>
+                <span class="product-card__price-sub">30 sheets / 30 washes</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Forest Fresh -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #D4EDD8 0%, #B0D4B8 100%);">
+            <span class="product-card__badge badge--eco">Eco Choice</span>
+            <span class="product-card__emoji">🌲</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#2A5C3F;"></span>
+              <span class="scent-dot" style="background:#5A9070;"></span>
+              <span class="scent-dot" style="background:#90C4A0;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Laundry Detergent</div>
+            <h3 class="product-card__name">Forest Fresh Laundry Sheets</h3>
+            <p class="product-card__desc">Breathe in the forest. Infused with Scots pine, cedarwood, and eucalyptus, these sheets leave clothes smelling crisp, clean, and grounded in nature.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌲 Scots Pine</span>
+              <span class="ingredient-tag">🪵 Cedarwood</span>
+              <span class="ingredient-tag">💨 Eucalyptus</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£9.99</span>
+                <span class="product-card__price-sub">30 sheets / 30 washes</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lavender & Chamomile -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #EDE0F5 0%, #D4B8E8 100%);">
+            <span class="product-card__badge badge--new">New</span>
+            <span class="product-card__emoji">💜</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#9B6FC4;"></span>
+              <span class="scent-dot" style="background:#C4A0D8;"></span>
+              <span class="scent-dot" style="background:#E0C8F0;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Laundry Detergent</div>
+            <h3 class="product-card__name">Lavender & Chamomile Laundry Sheets</h3>
+            <p class="product-card__desc">A calming blend of true Provençal lavender and gentle chamomile. Perfect for bedding and sleepwear — your sheets will be as calming as your skincare routine.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌸 Lavender Oil</span>
+              <span class="ingredient-tag">🌼 Chamomile</span>
+              <span class="ingredient-tag">🌿 Aloe Vera</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£9.99</span>
+                <span class="product-card__price-sub">30 sheets / 30 washes</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Citrus Burst -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #FFF3CC 0%, #FFD87A 100%);">
+            <span class="product-card__badge badge--best">Top Rated</span>
+            <span class="product-card__emoji">🍊</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#E8800A;"></span>
+              <span class="scent-dot" style="background:#F5B040;"></span>
+              <span class="scent-dot" style="background:#FFD87A;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Laundry Detergent</div>
+            <h3 class="product-card__name">Citrus Burst Laundry Sheets</h3>
+            <p class="product-card__desc">Energise your laundry with a zesty blend of sweet orange, lemon peel, and grapefruit. Natural limonene acts as a powerful grease-cutter — clean that smells alive.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🍋 Lemon Peel</span>
+              <span class="ingredient-tag">🍊 Sweet Orange</span>
+              <span class="ingredient-tag">🟡 Grapefruit</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£9.99</span>
+                <span class="product-card__price-sub">30 sheets / 30 washes</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /laundry -->
+
+
+    <!-- ─────────────────────────────────────
+         2. FABRIC CARE SHEETS
+    ───────────────────────────────────── -->
+    <div class="category-section" data-category="fabric-care">
+      <div class="category-header">
+        <div class="category-icon-wrap">
+          <div class="category-icon" style="background:rgba(168,196,138,0.25);">🌸</div>
+          <div>
+            <div class="category-title">Fabric Care Sheets</div>
+            <div class="category-subtitle">Botanical conditioners that love your clothes back</div>
+          </div>
+        </div>
+        <span class="category-count">3 products</span>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Silk & Botanicals -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #FFF0F5 0%, #F5C8D8 100%);">
+            <span class="product-card__badge badge--best">Best Seller</span>
+            <span class="product-card__emoji">🌺</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#C0607A;"></span>
+              <span class="scent-dot" style="background:#E090A8;"></span>
+              <span class="scent-dot" style="background:#F5C8D8;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Fabric Care</div>
+            <h3 class="product-card__name">Silk & Botanicals Fabric Care Sheets</h3>
+            <p class="product-card__desc">Infused with hydrolysed silk proteins and rosehip oil, these sheets soften fibres at a molecular level — your clothes emerge feeling luxuriously smooth and static-free.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌹 Rosehip Oil</span>
+              <span class="ingredient-tag">✨ Silk Proteins</span>
+              <span class="ingredient-tag">🌸 Rose Water</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£10.99</span>
+                <span class="product-card__price-sub">30 sheets / 30 loads</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Aloe & Green Tea -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #E0F5E8 0%, #B0E0C0 100%);">
+            <span class="product-card__badge badge--eco">Vegan</span>
+            <span class="product-card__emoji">🍵</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#2E7848;"></span>
+              <span class="scent-dot" style="background:#60B080;"></span>
+              <span class="scent-dot" style="background:#B0E0C0;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Fabric Care</div>
+            <h3 class="product-card__name">Aloe & Green Tea Fabric Care Sheets</h3>
+            <p class="product-card__desc">The antioxidant power of Japanese green tea extract combined with pure aloe vera gel. Protects colour vibrancy, reduces fibre friction, and leaves a clean, grassy freshness.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌱 Aloe Vera</span>
+              <span class="ingredient-tag">🍵 Green Tea</span>
+              <span class="ingredient-tag">🌿 Bamboo Extract</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£10.99</span>
+                <span class="product-card__price-sub">30 sheets / 30 loads</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Oat & Shea Sensitive -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #FFF8EE 0%, #F0D8A8 100%);">
+            <span class="product-card__badge badge--gentle">Sensitive Skin</span>
+            <span class="product-card__emoji">🌾</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#C49A6C;"></span>
+              <span class="scent-dot" style="background:#D8B888;"></span>
+              <span class="scent-dot" style="background:#F0D8A8;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Fabric Care</div>
+            <h3 class="product-card__name">Oat & Shea Sensitive Fabric Care Sheets</h3>
+            <p class="product-card__desc">Specially formulated for sensitive and eczema-prone skin. Colloidal oat milk soothes fibre surfaces while shea butter creates a softening barrier — gentle, fragrance-free comfort.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌾 Colloidal Oat</span>
+              <span class="ingredient-tag">🥜 Shea Butter</span>
+              <span class="ingredient-tag">Fragrance-Free</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£10.99</span>
+                <span class="product-card__price-sub">30 sheets / 30 loads</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /fabric-care -->
+
+
+    <!-- ─────────────────────────────────────
+         3. SCENT BOOSTERS
+    ───────────────────────────────────── -->
+    <div class="category-section" data-category="scent">
+      <div class="category-header">
+        <div class="category-icon-wrap">
+          <div class="category-icon" style="background:rgba(196,154,108,0.2);">✨</div>
+          <div>
+            <div class="category-title">Scent Booster Sheets</div>
+            <div class="category-subtitle">Long-lasting botanical fragrance from wash to wear</div>
+          </div>
+        </div>
+        <span class="category-count">3 products</span>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Wild Meadow -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #E8F5D8 0%, #C0D898 100%);">
+            <span class="product-card__badge badge--new">New</span>
+            <span class="product-card__emoji">🌼</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#7BA05B;"></span>
+              <span class="scent-dot" style="background:#C0D898;"></span>
+              <span class="scent-dot" style="background:#F0F8D8;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Scent Booster</div>
+            <h3 class="product-card__name">Wild Meadow Scent Booster Sheets</h3>
+            <p class="product-card__desc">A sun-drenched blend of wildflower nectar, clover, and fresh cut grass — nature's most uplifting scent captured in a single sheet. Lasts up to 12 weeks in the wardrobe.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌼 Wildflower</span>
+              <span class="ingredient-tag">🍀 Clover</span>
+              <span class="ingredient-tag">🌿 Vetiver</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£8.99</span>
+                <span class="product-card__price-sub">20 sheets</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ocean Breeze -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #D8F0FF 0%, #90C8F0 100%);">
+            <span class="product-card__badge badge--best">Fan Favourite</span>
+            <span class="product-card__emoji">🌊</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#1878C8;"></span>
+              <span class="scent-dot" style="background:#60A8D8;"></span>
+              <span class="scent-dot" style="background:#90C8F0;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Scent Booster</div>
+            <h3 class="product-card__name">Ocean Breeze Scent Booster Sheets</h3>
+            <p class="product-card__desc">Sea salt mineral notes wrapped in driftwood and marine kelp — a clean, airy fragrance that makes every fabric feel freshly aired. Add to the drum for a coastal freshness boost.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌊 Sea Minerals</span>
+              <span class="ingredient-tag">🪨 Driftwood</span>
+              <span class="ingredient-tag">🌿 Marine Kelp</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£8.99</span>
+                <span class="product-card__price-sub">20 sheets</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Warm Amber & Sandalwood -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #FFF0D8 0%, #E8C08A 100%);">
+            <span class="product-card__badge badge--eco">Limited</span>
+            <span class="product-card__emoji">🪵</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#8B5020;"></span>
+              <span class="scent-dot" style="background:#C07840;"></span>
+              <span class="scent-dot" style="background:#E8C08A;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Scent Booster</div>
+            <h3 class="product-card__name">Warm Amber & Sandalwood Scent Boosters</h3>
+            <p class="product-card__desc">Rich, grounding warmth from sustainably-sourced sandalwood and golden amber resin. A cocooning fragrance that transforms bedlinen into something truly luxurious.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🪵 Sandalwood</span>
+              <span class="ingredient-tag">✨ Amber Resin</span>
+              <span class="ingredient-tag">🌿 Patchouli</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£8.99</span>
+                <span class="product-card__price-sub">20 sheets</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /scent -->
+
+
+    <!-- ─────────────────────────────────────
+         4. FABRIC REFRESHER SHEETS
+    ───────────────────────────────────── -->
+    <div class="category-section" data-category="refresher">
+      <div class="category-header">
+        <div class="category-icon-wrap">
+          <div class="category-icon" style="background:rgba(90,144,112,0.15);">💨</div>
+          <div>
+            <div class="category-title">Fabric Refresher Sheets</div>
+            <div class="category-subtitle">Revive and refresh between washes, naturally</div>
+          </div>
+        </div>
+        <span class="category-count">2 products</span>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Eucalyptus Refresh -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #D8F0E8 0%, #A0D8B8 100%);">
+            <span class="product-card__badge badge--eco">Antibacterial</span>
+            <span class="product-card__emoji">🌿</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#1C7048;"></span>
+              <span class="scent-dot" style="background:#50A878;"></span>
+              <span class="scent-dot" style="background:#A0D8B8;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Fabric Refresher</div>
+            <h3 class="product-card__name">Eucalyptus & Mint Refresher Sheets</h3>
+            <p class="product-card__desc">Tuck a sheet into pillows, sofa cushions, gym bags or wardrobes. Eucalyptus oil's natural antibacterial properties neutralise odours while peppermint delivers a burst of vitality. Up to 8 weeks active fragrance.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">💨 Eucalyptus Oil</span>
+              <span class="ingredient-tag">🌿 Peppermint</span>
+              <span class="ingredient-tag">🌱 Tea Tree</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£7.99</span>
+                <span class="product-card__price-sub">12 sheets</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rose & Neroli -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #FFF0F0 0%, #F5C0C8 100%);">
+            <span class="product-card__badge badge--new">New</span>
+            <span class="product-card__emoji">🌹</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#B83058;"></span>
+              <span class="scent-dot" style="background:#D87898;"></span>
+              <span class="scent-dot" style="background:#F5C0C8;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Fabric Refresher</div>
+            <h3 class="product-card__name">Rose & Neroli Refresher Sheets</h3>
+            <p class="product-card__desc">A delicate, feminine accord of Bulgarian rose absolute and Italian neroli blossom. Perfect for lingerie drawers and wardrobe interiors — a breath of the botanical garden every time you open the door.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌹 Rose Absolute</span>
+              <span class="ingredient-tag">🍊 Neroli Blossom</span>
+              <span class="ingredient-tag">✨ Jasmine</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£7.99</span>
+                <span class="product-card__price-sub">12 sheets</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /refresher -->
+
+
+    <!-- ─────────────────────────────────────
+         5. PET BEDDING LAUNDRY SHEETS
+    ───────────────────────────────────── -->
+    <div class="category-section" data-category="pet">
+      <div class="category-header">
+        <div class="category-icon-wrap">
+          <div class="category-icon" style="background:rgba(168,196,138,0.25);">🐾</div>
+          <div>
+            <div class="category-title">Pet Range</div>
+            <div class="category-subtitle">Pet-safe, vet-approved botanical formulas</div>
+          </div>
+        </div>
+        <span class="category-count">2 products</span>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Pet Bedding Laundry -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #F0EEE0 0%, #D8D0A8 100%);">
+            <span class="product-card__badge badge--pet">Vet Approved</span>
+            <span class="product-card__emoji">🐶</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#7A6840;"></span>
+              <span class="scent-dot" style="background:#A89860;"></span>
+              <span class="scent-dot" style="background:#D8D0A8;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Pet Bedding Laundry</div>
+            <h3 class="product-card__name">Pet Bedding Laundry Sheets</h3>
+            <p class="product-card__desc">Formulated with the sensitivity of our furry family members in mind. Free from essential oils and fragrances that can irritate pets. Enzyme-boosted plant surfactants tackle stubborn pet odours and dander while remaining completely safe for cats, dogs, rabbits, and small animals.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌱 Plant Enzymes</span>
+              <span class="ingredient-tag">🌿 Aloe Vera</span>
+              <span class="ingredient-tag">Fragrance-Free</span>
+              <span class="ingredient-tag">🐾 Pet Safe</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£9.99</span>
+                <span class="product-card__price-sub">30 sheets / 30 washes</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pet Fabric Care -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #E8F0E0 0%, #C0D4A8 100%);">
+            <span class="product-card__badge badge--pet">Hypoallergenic</span>
+            <span class="product-card__emoji">🐱</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#5A7840;"></span>
+              <span class="scent-dot" style="background:#90A870;"></span>
+              <span class="scent-dot" style="background:#C0D4A8;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Pet Fabric Care</div>
+            <h3 class="product-card__name">Pet Fabric Care Sheets</h3>
+            <p class="product-card__desc">A hypoallergenic conditioner for pet bedding and blankets. Reduces static that attracts fur, softens fibres for extra comfort, and uses oat extract to soothe skin contact — perfect for pets with sensitive skin or fur.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌾 Oat Extract</span>
+              <span class="ingredient-tag">🌱 Aloe Vera</span>
+              <span class="ingredient-tag">🐾 Pet Safe</span>
+              <span class="ingredient-tag">Fragrance-Free</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£10.99</span>
+                <span class="product-card__price-sub">30 sheets / 30 loads</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /pet -->
+
+
+    <!-- ─────────────────────────────────────
+         6. AIR FRESHENER SHEETS
+    ───────────────────────────────────── -->
+    <div class="category-section" data-category="air">
+      <div class="category-header">
+        <div class="category-icon-wrap">
+          <div class="category-icon" style="background:rgba(144,200,240,0.2);">🌬️</div>
+          <div>
+            <div class="category-title">Air Freshener Sheets</div>
+            <div class="category-subtitle">Pure botanical fragrance for every space</div>
+          </div>
+        </div>
+        <span class="category-count">3 products</span>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Linen & Cedar -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #E8E8E0 0%, #C8C0A8 100%);">
+            <span class="product-card__badge badge--best">Best Seller</span>
+            <span class="product-card__emoji">🪵</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#6A5840;"></span>
+              <span class="scent-dot" style="background:#9A8868;"></span>
+              <span class="scent-dot" style="background:#C8C0A8;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Air Freshener</div>
+            <h3 class="product-card__name">Linen & Cedar Air Freshener Sheets</h3>
+            <p class="product-card__desc">Clean sun-dried linen meets the warm resinous depth of Atlas cedarwood. Place in drawers, wardrobes, shoe racks, or cars. Naturally moth-repellent. Lasts up to 3 months per sheet.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌿 Clean Linen</span>
+              <span class="ingredient-tag">🪵 Cedarwood</span>
+              <span class="ingredient-tag">🌿 Bergamot</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£6.99</span>
+                <span class="product-card__price-sub">8 sheets</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wildflower -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #FFF0E8 0%, #F0C8A0 100%);">
+            <span class="product-card__badge badge--new">New</span>
+            <span class="product-card__emoji">🌻</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#D07820;"></span>
+              <span class="scent-dot" style="background:#E8A848;"></span>
+              <span class="scent-dot" style="background:#F0C8A0;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Air Freshener</div>
+            <h3 class="product-card__name">Wildflower & Honey Air Freshener Sheets</h3>
+            <p class="product-card__desc">The golden sweetness of wildflower honey blended with beeswax absolute and meadow botanicals. A warm, golden-hour fragrance for living rooms, bedrooms, or anywhere that needs a hug of nature.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌻 Wildflower</span>
+              <span class="ingredient-tag">🍯 Beeswax</span>
+              <span class="ingredient-tag">🌸 Mimosa</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£6.99</span>
+                <span class="product-card__price-sub">8 sheets</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Forest Rain -->
+        <div class="product-card">
+          <div class="product-card__visual" style="background: linear-gradient(135deg, #D8EEF8 0%, #A0C8E0 100%);">
+            <span class="product-card__badge badge--eco">Eco Choice</span>
+            <span class="product-card__emoji">🌧️</span>
+            <div class="product-card__scent-dots">
+              <span class="scent-dot" style="background:#205880;"></span>
+              <span class="scent-dot" style="background:#508898;"></span>
+              <span class="scent-dot" style="background:#A0C8E0;"></span>
+            </div>
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__category-tag">Air Freshener</div>
+            <h3 class="product-card__name">Forest Rain Air Freshener Sheets</h3>
+            <p class="product-card__desc">Petrichor-inspired — the electric freshness of rain on earth, fern fronds, and dark green moss. A sophisticated, gender-neutral fragrance for offices, cars, and contemporary living spaces.</p>
+            <div class="product-card__ingredients">
+              <span class="ingredient-tag">🌧️ Petrichor</span>
+              <span class="ingredient-tag">🌿 Forest Fern</span>
+              <span class="ingredient-tag">🪨 Oakmoss</span>
+            </div>
+            <div class="product-card__footer">
+              <div class="product-card__price">
+                <span class="product-card__price-main">£6.99</span>
+                <span class="product-card__price-sub">8 sheets</span>
+              </div>
+              <button class="product-card__add" title="Add to bag">+</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /air -->
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     INGREDIENTS SHOWCASE
+══════════════════════════════════════ -->
+<section class="ingredients-section" id="ingredients">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-label">What's Inside</div>
+      <h2 class="section-title">The Raw Power of Nature</h2>
+      <p class="section-desc">Every ingredient is chosen for a reason — backed by botanical science and proven by generations of natural wisdom.</p>
+    </div>
+
+    <div class="ingredients-grid">
+      <div class="ingredient-card">
+        <span class="ingredient-card__emoji">🌱</span>
+        <h4 class="ingredient-card__name">Aloe Vera</h4>
+        <p class="ingredient-card__benefit">Soothes and conditions fabric fibres at a molecular level, locking in softness and reducing static.</p>
+      </div>
+      <div class="ingredient-card">
+        <span class="ingredient-card__emoji">🌹</span>
+        <h4 class="ingredient-card__name">Rosehip Oil</h4>
+        <p class="ingredient-card__benefit">Rich in omega fatty acids — nourishes delicate fabrics the same way it nourishes skin.</p>
+      </div>
+      <div class="ingredient-card">
+        <span class="ingredient-card__emoji">🌾</span>
+        <h4 class="ingredient-card__name">Colloidal Oat</h4>
+        <p class="ingredient-card__benefit">A millennia-old skin soother repurposed for fabric — deeply calming, especially against sensitive skin.</p>
+      </div>
+      <div class="ingredient-card">
+        <span class="ingredient-card__emoji">🪵</span>
+        <h4 class="ingredient-card__name">Cedarwood</h4>
+        <p class="ingredient-card__benefit">A natural moth deterrent and grounding woody fragrance from sustainably-managed forests.</p>
+      </div>
+      <div class="ingredient-card">
+        <span class="ingredient-card__emoji">💨</span>
+        <h4 class="ingredient-card__name">Eucalyptus</h4>
+        <p class="ingredient-card__benefit">Naturally antibacterial and antifungal — neutralises odour-causing bacteria without harsh chemicals.</p>
+      </div>
+      <div class="ingredient-card">
+        <span class="ingredient-card__emoji">🍋</span>
+        <h4 class="ingredient-card__name">Citric Acid</h4>
+        <p class="ingredient-card__benefit">Derived from fermented plant sugars — softens water, boosts cleaning power, and prevents limescale.</p>
+      </div>
+      <div class="ingredient-card">
+        <span class="ingredient-card__emoji">✨</span>
+        <h4 class="ingredient-card__name">Silk Proteins</h4>
+        <p class="ingredient-card__benefit">Hydrolysed silk adds a luminous smoothness to fabric surfaces, reducing friction and pilling.</p>
+      </div>
+      <div class="ingredient-card">
+        <span class="ingredient-card__emoji">🌿</span>
+        <h4 class="ingredient-card__name">Plant Surfactants</h4>
+        <p class="ingredient-card__benefit">Derived from coconut, corn, and sugar cane — powerfully clean while remaining gentle on skin and waterways.</p>
+      </div>
+      <div class="ingredient-card">
+        <span class="ingredient-card__emoji">🌱</span>
+        <h4 class="ingredient-card__name">Plant Enzymes</h4>
+        <p class="ingredient-card__benefit">Biological catalysts that break down protein, starch and fat stains at low temperatures — saving energy.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SUSTAINABILITY
+══════════════════════════════════════ -->
+<section class="sustainability" id="sustainability">
+  <div class="sustainability__inner">
+    <div>
+      <div class="sustainability__label section-label">Our Commitment</div>
+      <h2 class="sustainability__title">Good for You. Good for the Planet.</h2>
+      <p class="sustainability__desc">
+        Simple Living Eco exists because we believe truly clean laundry shouldn't cost the earth — literally.
+        Every decision, from formulation to packaging, is made with people and planet in equal measure.
+      </p>
+      <ul class="sustainability__list">
+        <li>100% plant-based and biodegradable active ingredients</li>
+        <li>Plastic-free, 100% recycled and compostable card packaging</li>
+        <li>Concentrated formula = 94% less water than liquid detergent</li>
+        <li>Cruelty-free — never tested on animals, ever</li>
+        <li>Vegan Society certified across the full range</li>
+        <li>Manufactured in the UK using renewable energy</li>
+        <li>1% of revenue donated to ocean plastic clean-up projects</li>
+      </ul>
+    </div>
+
+    <div class="sustainability__visual">
+      <div class="eco-stat eco-stat--accent">
+        <span class="eco-stat__num">94%</span>
+        <div class="eco-stat__label">Less water per wash than liquid detergent</div>
+      </div>
+      <div class="eco-stat">
+        <span class="eco-stat__num">0</span>
+        <div class="eco-stat__label">Plastic in our packaging</div>
+      </div>
+      <div class="eco-stat">
+        <span class="eco-stat__num">30+</span>
+        <div class="eco-stat__label">Wash cycles from one compostable pack</div>
+      </div>
+      <div class="eco-stat eco-stat--accent">
+        <span class="eco-stat__num">1%</span>
+        <div class="eco-stat__label">Revenue to ocean clean-up — every sale</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <div class="footer__brand-name">Simple Living Eco</div>
+      <div class="footer__brand-tagline">"Skincare for your fabrics, infused with the raw power of nature."</div>
+      <p class="footer__brand-desc">Ultra-concentrated botanical sheet detergents and fabric care, formulated without compromise — for people who care about what touches their skin and their planet.</p>
+    </div>
+
+    <div>
+      <div class="footer__col-title">Products</div>
+      <ul class="footer__links">
+        <li><a href="#catalogue">Laundry Detergent Sheets</a></li>
+        <li><a href="#catalogue">Fabric Care Sheets</a></li>
+        <li><a href="#catalogue">Scent Booster Sheets</a></li>
+        <li><a href="#catalogue">Fabric Refresher Sheets</a></li>
+        <li><a href="#catalogue">Pet Bedding Laundry</a></li>
+        <li><a href="#catalogue">Pet Fabric Care</a></li>
+        <li><a href="#catalogue">Air Freshener Sheets</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer__col-title">Company</div>
+      <ul class="footer__links">
+        <li><a href="#">Our Story</a></li>
+        <li><a href="#ingredients">Ingredients</a></li>
+        <li><a href="#sustainability">Sustainability</a></li>
+        <li><a href="#">Stockists</a></li>
+        <li><a href="#">Press</a></li>
+        <li><a href="#">Careers</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer__col-title">Help</div>
+      <ul class="footer__links">
+        <li><a href="#">Usage Guides</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Subscriptions</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <span>© 2025 Simple Living Eco. All rights reserved.</span>
+    <div class="footer__certifications">
+      <span class="cert-badge">🐰 Cruelty-Free</span>
+      <span class="cert-badge">🌱 Vegan</span>
+      <span class="cert-badge">♻️ Plastic-Free</span>
+      <span class="cert-badge">🇬🇧 Made in UK</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
